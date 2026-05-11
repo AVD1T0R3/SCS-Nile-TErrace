@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Menu</title>
+    <link rel="stylesheet" href="./Assets/CSS/style.css">
+    <link rel="shortcut icon" type="image/x-icon" href="./Assets/Images/Logo/Logo-removebg-preview.ico">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+    <!-- Open Graph Meta Tags -->
+<meta property="og:title" content="Nile Terrace – Come For a Drink, Stay For a Meal" />
+<meta property="og:description" content="Experience the best drinks, meals, and ambiance in town at Nile Terrace." />
+<meta property="og:image" content="https://nile-terrace.netlify.app/Assets/Images/Logo/Logo.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://nile-terrace.netlify.app/" />
+<meta property="og:site_name" content="Nile Terrace" />
+<meta property="og:locale" content="en_US" />
+</head>
+
+<body>
+    <header class="navbar sticky top-0 z-50 bg-neutral">
+        <div class="navbar bg-header-transparent">
+            <div class="navbar-start">
+                <div class="dropdown">
+                    <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                            stroke="#d6ab00">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h8m-8 6h16" />
+                        </svg>
+                    </div>
+                    <ul tabindex="0"
+                        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                        <li><a href="#">HOME</a></li>
+                        <li>
+                            <a>MENU</a>
+                            <ul class="p-2">
+                                <li><a href="#restaurant" class="text-[#d6ab00]">Restaurant Menu</a></li>
+                                <li><a href="#bar" class="text-[#d6ab00]">Bar Food Menu</a></li>
+                                <li><a href="#drinks" class="text-[#d6ab00]">Drinks Menu</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="/index.html#specials">SPECIALS</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="navbar-center hidden lg:flex">
+                <ul class="menu menu-horizontal px-1">
+                    <li><a href="#" class="text-[#d6ab00] hover:underline decoration-[#d6ab00]">HOME</a></li>
+                    <li>
+                        <details>
+                            <summary class="text-[#d6ab00] hover:underline decoration-[#d6ab00]">MENU</summary>
+                            <ul class="p-2">
+                                <li><a href="/menu.html#restaurant" class="text-[#d6ab00] hover:bg-black">Restaurant Menu</a></li>
+                                <li><a href="/menu.html#bar" class="text-[#d6ab00] hover:bg-black">Bar Food Menu</a></li>
+                                <li><a href="/menu.html#drinks" class="text-[#d6ab00] hover:bg-black">Drinks Menu</a></li>
+                            </ul>
+                        </details>
+                    </li>
+                    <li><a href="/index.html#specials"
+                            class="text-[#d6ab00] hover:underline decoration-[#d6ab00]">SPECIALS</a></li>
+                </ul>
+            </div>
+            <div class="navbar-end">
+                <a class="btn text-[#d6ab00] border-[#d6ab00] bg-transparent 
+                 hover:bg-white hover:text-black" href="./reservations.html" target="_blank">
+                    MAKE A RESERVATION</a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <center>
+            <img src="/Assets/Images/Logo/Logo-removebg-preview.ico">
+            <p class="text-white pt-10 pb-10 text-7xl underline decoration-[#d6ab00]"><b>Menu</b></p>
+            <p class="text-white text-2xl pb-5"><i>Indulge in the freedom of choice with our exquisite à la carte menu,
+                    offering a
+                    variety of individually crafted dishes made to order.</i></p>
+        </center>
+        <hr style="background-color:#d6ab00; height: 2px; border: none; width: 70%; margin: auto;">
+        <center>
+           <p class="text-[#d6ab00] pb-5 pt-5"><i><strong>Prices indicated are in Ugandan shillings(UGX) and inclusive of all taxes</strong></i></p> 
+        </center>
+        <div class="pt-10">
+            <center>
+                <img src="/Assets/Images/Logo/Logo-removebg-preview.ico">
+                <p id="restaurant" class="text-white pt-25 pb-10 text-5xl underline decoration-[#d6ab00]"><b>Restaurant Menu</b></p>
+            </center>
+        </div>
+        <div class="p-10 justify-between gap-3 flex flex-wrap">
+            <div class="card card-border bg-[#333333] w-96">
+                <div class="card-body">
+                    <h2 class="card-title text-white">Beef carpaccio</h2>
+                    <p class="text-white">Thin layer of dry aged beef, togarashi seasoned, aged balsamic reduction,
+                        matchstick banana
+                        Plantain fritters, Parmesan flakes, rucola, grainy mustard bubbles, olive dust.
+                        Goes down well with calvet merlot/cab, France</p>
+                    <hr>
+                    <div class="card-actions justify-end">
+                        <p class="text-white text-2xl ">25000</p>
+                        <button class="btn btn-primary btn text-[#d6ab00] border-[#d6ab00] bg-transparent 
+                 hover:bg-[#d6ab00] hover:text-black ">Get</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-border bg-[#333333] w-96">
+                <div class="card-body ">
+                    <h2 class="card-title text-white">Chicken Oriental satay</h2>
+                    <p class="text-white">Savory chicken satay skewers, mild spiced, fragrant seasoning, ground peanut
+                        dipping Sauce,
+                        tomato & basil chutney, pineapple coulis, served on crunchy lettuce.
+                        Goes well with Hardy’s Riesling</p>
+                    <hr>
+                    <div class="card-actions justify-end">
+                        <p class="text-white text-2xl ">25000</p>
+                        <button class="btn btn-primary btn text-[#d6ab00] border-[#d6ab00] bg-transparent 
+                 hover:bg-[#d6ab00] hover:text-black ">Get</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-border bg-[#333333] w-96">
+                <div class="card-body ">
+                    <h2 class="card-title text-white">Tongarashi seared tuna</h2>
+                    <p class="text-white">Pan flamed seared tuna, nicoise salad, vine tomatoes, new potatoes,
+                        green beans, free range Egg, Kalamata olives & tongarashi sauce.
+                        Goes down well with mud house sauv blanc</p>
+                    <hr>
+                    <div class="card-actions justify-end">
+                        <p class="text-white text-2xl ">35000</p>
+                        <button class="btn btn-primary btn text-[#d6ab00] border-[#d6ab00] bg-transparent 
+                 hover:bg-[#d6ab00] hover:text-black ">Get</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-border bg-[#333333] w-96">
+                <div class="card-body text-white">
+                    <h2 class="card-title">A medley of leafy greens (suitable for vegetarians)</h2>
+                    <p>Romaine lettuce, arugula, charred peppers, black beans, avocado,
+                        sweetcorn, cucumber, pickled cherry tomatoes with aged balsamic
+                        dressing
+                        Best taken with Zenato Chardonnay from Argentina</p>
+                    <hr>
+                    <div class="card-actions justify-end">
+                        <p class="text-white text-2xl ">20000</p>
+                        <button class="btn btn-primary btn text-[#d6ab00] border-[#d6ab00] bg-transparent 
+                 hover:bg-[#d6ab00] hover:text-black ">Get</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-border bg-[#333333] w-96">
+                <div class="card-body text-white">
+                    <h2 class="card-title">Pork fillet in pad Thai sauce</h2>
+                    <p>Szechuan spring onions, pok choy, Mushrooms, bell peppers,beans pouts Pad Thai sauce, noodles,
+                        tofu and cashew nuts.
+                        Perfectly enjoyed with Kumala Reserve Chenin Blanc</p>
+                    <hr>
+                    <div class="card-actions justify-end">
+                        <p class="text-white text-2xl ">35000</p>
+                        <button class="btn btn-primary btn text-[#d6ab00] border-[#d6ab00] bg-transparent 
+                 hover:bg-[#d6ab00] hover:text-black ">Get</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-border bg-[#333333] w-96">
+                <div class="card-body text-white">
+                    <h2 class="card-title">Beef short ribs</h2>
+                    <p>24 hr- slow cooked rib of beef, 5 baise seasoning, and wild forest mushrooms with house port
+                        Wine, Young Orange & butternut squash, basil oil. Perfectly enjoyed with
+                        Zenato Sav. Blanc from Italy</p>
+                    <hr>
+                    <div class="card-actions justify-end">
+                        <p class="text-white text-2xl ">35000</p>
+                        <button class="btn btn-primary btn text-[#d6ab00] border-[#d6ab00] bg-transparent 
+                 hover:bg-[#d6ab00] hover:text-black ">Get</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <hr style="background-color:#d6ab00; height: 2px; border: none; width: 70%; margin: auto;">
+        <div class="pt-10">
+            <center>
+                <img src="/Assets/Images/Logo/Logo-removebg-preview.ico">
+                <p id="bar" class="text-white pt-25 pb-10 text-5xl underline decoration-[#d6ab00]"><b>Bar Food Menu</b></p>
+            </center>
+        </div>
+        <div class="p-10 justify-between gap-3 flex flex-wrap">
+            <div class="card card-border bg-[#333333] w-96">
+                <div class="card-body text-white">
+                    <h2 class="card-title">Fried goat</h2>
+                    <p>African style fried goat and served with salad and fried plantain</p>
+                    <hr>
+                    <div class="card-actions justify-end">
+                        <p class="text-white text-2xl ">35000</p>
+                        <button class="btn btn-primary btn text-[#d6ab00] border-[#d6ab00] bg-transparent 
+                 hover:bg-[#d6ab00] hover:text-black ">Get</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-border bg-[#333333] w-96">
+                <div class="card-body text-white">
+                    <h2 class="card-title">Loaded Nachos</h2>
+                    <p>Herbed & spiced Jacked nachos, pico de Gallo, jalapeno, chopped onion, cilantro, lime cheese
+                        fondue, Guacamole, salsa and sour cream.</p>
+                    <hr>
+                    <div class="card-actions justify-end">
+                        <p class="text-white text-2xl ">30000</p>
+                        <button class="btn btn-primary btn text-[#d6ab00] border-[#d6ab00] bg-transparent 
+                 hover:bg-[#d6ab00] hover:text-black ">Get</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-border bg-[#333333] w-96">
+                <div class="card-body text-white">
+                    <h2 class="card-title">Quatro formaggi</h2>
+                    <p>Areal four cheese pizza is made with four incredible and delicious cheese on a light and crispy
+                        crust</p>
+                    <hr>
+                    <div class="card-actions justify-end">
+                        <p class="text-white text-2xl ">25000</p>
+                        <button class="btn btn-primary btn text-[#d6ab00] border-[#d6ab00] bg-transparent 
+                 hover:bg-[#d6ab00] hover:text-black ">Get</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-border bg-[#333333] w-96">
+                <div class="card-body text-white">
+                    <h2 class="card-title">Chicken peri peri</h2>
+                    <p>3600 shocked sea bass fillet, young leek fondue, glazed edamame, confit of tomato, basil & garlic
+                        in Pernod butter.
+                        Goes well with Domaine st Cecile chardonnay</p>
+                    <hr>
+                    <div class="card-actions justify-end">
+                        <p class="text-white text-2xl ">30000</p>
+                        <button class="btn btn-primary btn text-[#d6ab00] border-[#d6ab00] bg-transparent 
+                 hover:bg-[#d6ab00] hover:text-black ">Get</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-border bg-[#333333] w-96">
+                <div class="card-body text-white">
+                    <h2 class="card-title">Pork chops</h2>
+                    <p>Open flame grilled western pork, perfectly toasted with our garden herbs, triple fries, sweet
+                        mustard sauce and garden salad</p>
+                    <hr>
+                    <div class="card-actions justify-end">
+                        <p class="text-white text-2xl ">45000</p>
+                        <button class="btn btn-primary btn text-[#d6ab00] border-[#d6ab00] bg-transparent 
+                 hover:bg-[#d6ab00] hover:text-black ">Get</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-border bg-[#333333] w-96">
+                <div class="card-body text-white">
+                    <h2 class="card-title">Half grill chicken</h2>
+                    <p>Grilled chicken halves with juicy, tender meat and crispy skin with bbq sauce</p>
+                    <hr>
+                    <div class="card-actions justify-end">
+                        <p class="text-white text-2xl ">45000</p>
+                        <button class="btn btn-primary btn text-[#d6ab00] border-[#d6ab00] bg-transparent 
+                 hover:bg-[#d6ab00] hover:text-black ">Get</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr style="background-color:#d6ab00; height: 2px; border: none; width: 70%; margin: auto;">
+        <div class="pt-10">
+            <center>
+                <img src="/Assets/Images/Logo/Logo-removebg-preview.ico">
+                <p id="drinks" class="text-white pt-25 pb-10 text-5xl underline decoration-[#d6ab00]"><b>Drinks Menu</b></p>
+            </center>
+        </div>
+        <div class="p-10 justify-between gap-3 flex flex-wrap">
+            <div class="card card-border bg-[#333333] w-96">
+                <div class="card-body text-white">
+                    <h2 class="card-title">RASPBERRY MINT COSMO</h2>
+                    <p>Freshness and wilderness fight one of the greatest classic with Mint, Rasp, Citrus Vodka & Orange
+                        liquer Cranberry juice</p>
+                    <hr>
+                    <div class="card-actions justify-end">
+                        <p class="text-white text-2xl ">25000</p>
+                        <button class="btn btn-primary btn text-[#d6ab00] border-[#d6ab00] bg-transparent 
+                 hover:bg-[#d6ab00] hover:text-black ">Get</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-border bg-[#333333] w-96">
+                <div class="card-body text-white">
+                    <h2 class="card-title">POMEGRANATE MAGARITA</h2>
+                    <p>Mexicans can come & try our Kukumanga tartness & Gold Tequila fresh Lime & Orange Liquer</p>
+                    <hr>
+                    <div class="card-actions justify-end">
+                        <p class="text-white text-2xl ">35000</p>
+                        <button class="btn btn-primary btn text-[#d6ab00] border-[#d6ab00] bg-transparent 
+                 hover:bg-[#d6ab00] hover:text-black ">Get</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-border bg-[#333333] w-96">
+                <div class="card-body text-white">
+                    <h2 class="card-title">JAMES BOND PASSION</h2>
+                    <p>Gin James Bond style with fresh Passion fruit</p>
+                    <hr>
+                    <div class="card-actions justify-end">
+                        <p class="text-white text-2xl ">40000</p>
+                        <button class="btn btn-primary btn text-[#d6ab00] border-[#d6ab00] bg-transparent 
+                 hover:bg-[#d6ab00] hover:text-black ">Get</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-border bg-[#333333] w-96">
+                <div class="card-body text-white">
+                    <h2 class="card-title">DIY GIN AFFAIR</h2>
+                    <p>Get involved to create your G&T to your liking with either toasted Rosemary, Cucumber, Strawberry
+                        and Black pepper , Hibiscus essence</p>
+                    <hr>
+                    <div class="card-actions justify-end">
+                        <p class="text-white text-2xl ">35000</p>
+                        <button class="btn btn-primary btn text-[#d6ab00] border-[#d6ab00] bg-transparent 
+                 hover:bg-[#d6ab00] hover:text-black ">Get</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-border bg-[#333333] w-96">
+                <div class="card-body text-white">
+                    <h2 class="card-title">
+                        COCKTAILS
+                        NAPOLEON BONAPARTE</h2>
+                    <p>French revolution converted in Whisky and complimented by Sweet Vermouth spiced by
+                        our homemade Grapefruit on Cinnamon</p>
+                    <hr>
+                    <div class="card-actions justify-end">
+                        <p class="text-white text-2xl ">25000</p>
+                        <button class="btn btn-primary btn text-[#d6ab00] border-[#d6ab00] bg-transparent 
+                 hover:bg-[#d6ab00] hover:text-black ">Get</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-border bg-[#333333] w-96">
+                <div class="card-body text-white">
+                    <h2 class="card-title">FROSTY WHISKY SOUR</h2>
+                    <p>Whisky Lemon and our homemade Lemon Grass syrup optional Egg white or Chick Peas</p>
+                    <hr>
+                    <div class="card-actions justify-end">
+                        <p class="text-white text-2xl ">35000</p>
+                        <button class="btn btn-primary btn text-[#d6ab00] border-[#d6ab00] bg-transparent 
+                 hover:bg-[#d6ab00] hover:text-black ">Get</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="pt-10">
+            <center>
+                <img src="/Assets/Images/Logo/Logo-removebg-preview.ico">
+                <p class="text-white pt-10 pb-10 text-5xl underline decoration-[#d6ab00]"><b>Sides</b></p>
+            </center>
+        </div>
+        <div class=" mx-auto">
+            <div class="overflow-x-auto rounded-box border border-base-content/5 bg-[#333333] w-100 mx-auto">
+                <table class="table mx-auto ">
+                    <tbody>
+                        <tr>
+                            <td class="text-white">Spicy baby Gonja</td>
+                            <td class="text-white">8000</td>
+                        </tr>
+                        <tr>
+                            <td class="text-white">Classic French fries</td>
+                            <td class="text-white">13000</td>
+                        </tr>
+                        <tr>
+                            <td class="text-white">Bone marrow rice</td>
+                            <td class="text-white">15000</td>
+                        </tr>
+                        <tr>
+                            <td class="text-white">Vegetable rice</td>
+                            <td class="text-white">15000</td>
+                        </tr>
+                        <tr>
+                            <td class="text-white">Spicy jacket potatoes</td>
+                            <td class="text-white">14000</td>
+                        </tr>
+                        <tr>
+                            <td class="text-white">Sautéed corn on the cob</td>
+                            <td class="text-white">9000</td>
+                        </tr>
+                        <tr>
+                            <td class="text-white">Mushroom sauce</td>
+                            <td class="text-white">15000</td>
+                        </tr>
+                        <tr>
+                            <td class="text-white">Garden salad</td>
+                            <td class="text-white">17000</td>
+                        </tr>
+                        <tr>
+                            <td class="text-white">Red wine jus</td>
+                            <td class="text-white">21000</td>
+                        </tr>
+                        <tr>
+                            <td class="text-white">Sweet potato puree</td>
+                            <td class="text-white">18000</td>
+                        </tr>
+                        <tr>
+                            <td class="text-white">Parsley potatoes</td>
+                            <td class="text-white">14000</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <div class="pt-10">
+            <center>
+                <img src="/Assets/Images/Logo/Logo-removebg-preview.ico">
+                <p class="text-white pt-10 pb-10 text-5xl underline decoration-[#d6ab00]"><b>Beverages</b></p>
+            </center>
+        </div>
+        <div class=" mx-auto pb-10">
+            <div class="overflow-x-auto rounded-box border border-base-content/5 bg-[#333333] w-100 mx-auto">
+                <table class="table mx-auto ">
+                    <tbody>
+                        <tr>
+                            <td class="text-white">Beer</td>
+                            <td class="text-white">8000</td>
+                        </tr>
+                        <tr>
+                            <td class="text-white">International Beers</td>
+                            <td class="text-white">10000</td>
+                        </tr>
+                        <tr>
+                            <td class="text-white">Whiskey</td>
+                            <td class="text-white">250000</td>
+                        </tr>
+                        <tr>
+                            <td class="text-white">Brandy</td>
+                            <td class="text-white">300000</td>
+                        </tr>
+                        <tr>
+                            <td class="text-white">Vodka</td>
+                            <td class="text-white">450000</td>
+                        </tr>
+                        <tr>
+                            <td class="text-white">Tequila</td>
+                            <td class="text-white">250000</td>
+                        </tr>
+                        <tr>
+                            <td class="text-white">Wine</td>
+                            <td class="text-white">90000</td>
+                        </tr>
+                        <tr>
+                            <td class="text-white">Rum</td>
+                            <td class="text-white">170000</td>
+                        </tr>
+                        <tr>
+                            <td class="text-white">Black Tea</td>
+                            <td class="text-white">21000</td>
+                        </tr>
+                        <tr>
+                            <td class="text-white">African Tea</td>
+                            <td class="text-white">18000</td>
+                        </tr>
+                        <tr>
+                            <td class="text-white">Juice</td>
+                            <td class="text-white">15000</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+   <footer class="footer sm:footer-horizontal bg-neutral text-neutral-content p-10">
+        <aside>
+            <img src="./Assets/Images/Logo/Logo-removebg-preview.ico">
+            <p>
+                <strong>Nile Terrace</strong>
+                <br />
+                <i>Come for a drink, Stay for a meal</i>
+            </p>
+        </aside>
+        <nav>
+            <h6 class="footer-title text-2xl">Social</h6>
+            <div class="grid grid-flow-col gap-4">
+                <a href="https://www.linkedin.com/in/abel-abaho-b36a752a6?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                    target="_blank"><i class="bx bxl-linkedin"></i></a>
+                <a href="https://x.com/Abel_Abaho?t=aNoqYc_xLgap5BLuvc2Etw&s=09" target="_blank"><i
+                        class="bx bxl-twitter"></i></a>
+                <a href="https://wa.me/256784803650" target="_blank"><i class="bx bxl-whatsapp"></i></a>
+                <a href="https://www.instagram.com/_that.abaho.guy?igsh=eTIyMDl4bnkwOHpmr" target="_blank"><i
+                        class="bx bxl-instagram"></i></a>
+            </div>
+            <p class="text-2xl">
+                <i>©Nile Terrace 2025</i>
+            </p>
+        </nav>
+    </footer>
+</body>
+
+</html>

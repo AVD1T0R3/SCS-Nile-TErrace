@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make a Reservation</title>
+    <link rel="stylesheet" href="./Assets/CSS/style.css">
+    <link rel="shortcut icon" type="image/x-icon" href="./Assets/Images/Logo/Logo-removebg-preview.ico">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+    <!-- Open Graph Meta Tags -->
+<meta property="og:title" content="Nile Terrace – Come For a Drink, Stay For a Meal" />
+<meta property="og:description" content="Experience the best drinks, meals, and ambiance in town at Nile Terrace." />
+<meta property="og:image" content="https://nile-terrace.netlify.app/Assets/Images/Logo/Logo.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://nile-terrace.netlify.app/" />
+<meta property="og:site_name" content="Nile Terrace" />
+<meta property="og:locale" content="en_US" />
+</head>
+
+<body>
+    <header class="navbar sticky top-0 z-50 bg-neutral">
+        <div class="navbar bg-header-transparent">
+            <div class="navbar-start">
+                <div class="dropdown">
+                    <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                            stroke="#d6ab00">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h8m-8 6h16" />
+                        </svg>
+                    </div>
+                    <ul tabindex="0"
+                        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                        <li><a href="#">HOME</a></li>
+                        <li>
+                            <a>MENU</a>
+                            <ul class="p-2">
+                                <li><a href="/menu.html#restaurant" class="text-[#d6ab00]">Restaurant Menu</a></li>
+                                <li><a href="/menu.html#bar" class="text-[#d6ab00]">Bar Menu</a></li>
+                                <li><a href="/menu.html#drinks" class="text-[#d6ab00]">Drinks Menu</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="/index.html#specials">SPECIALS</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="navbar-center hidden lg:flex">
+                <ul class="menu menu-horizontal px-1">
+                    <li><a href="#" class="text-[#d6ab00] hover:underline decoration-[#d6ab00]">HOME</a></li>
+                    <li>
+                        <details>
+                            <summary class="text-[#d6ab00] hover:underline decoration-[#d6ab00]">MENU</summary>
+                            <ul class="p-2">
+                                <li><a href="/menu.html#restaurant" class="text-[#d6ab00] hover:bg-black">Restaurant
+                                        Menu</a></li>
+                                <li><a href="/menu.html#bar" class="text-[#d6ab00] hover:bg-black">Bar Menu</a></li>
+                                <li><a href="/menu.html#drinks" class="text-[#d6ab00] hover:bg-black">Drinks Menu</a>
+                                </li>
+                            </ul>
+                        </details>
+                    </li>
+                    <li><a href="/index.html#specials"
+                            class="text-[#d6ab00] hover:underline decoration-[#d6ab00]">SPECIALS</a></li>
+                </ul>
+            </div>
+            <div class="navbar-end">
+                <a class="btn text-[#d6ab00] border-[#d6ab00] bg-transparent 
+                 hover:bg-white hover:text-black" href="./reservations.html" target="_blank">
+                    MAKE A RESERVATION</a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <center>
+            <p class="text-white pt-10 pb-10 text-7xl underline decoration-[#d6ab00]"><b>Make a reservation</b></p><br>
+        </center>
+    </main>
+    <center>
+        <p class="text-white text-2xl"><i>Fill This form to book your slot<br>
+                Together, let's make your dining experience a memorable adventure</i></p>
+    </center>
+    <div class="flex flex-wrap gap-4 p-4">
+        <div class="flex flex-wrap gap-4 p-4">
+            <div class="mx-auto">
+                <img class="mx-auto" src="./Assets/Images/Logo/Logo-removebg-preview.ico">
+                <img src="/Assets/Images/BG/restaurant.jpg">
+            </div>
+        </div>
+        <form class="mx-auto w-100">
+            <div class="flex flex-wrap gap-4 p-4">
+                <p class="text-white">First name</p>
+                <input type="text" class="input validator" required placeholder="-First name-"
+                    pattern="[A-Za-z][A-Za-z0-9\-]*" minlength="3" maxlength="30"
+                    title="Only letters, numbers or dash" />
+                <p class="validator-hint">
+                    Must be 3 to 30 characters
+                    <br />containing only letters, numbers or dash
+                </p>
+            </div>
+            <div class="flex flex-wrap gap-4 p-4">
+                <p class="text-white">Last name</p>
+                <input type="text" class="input validator" required placeholder="-Last name-"
+                    pattern="[A-Za-z][A-Za-z0-9\-]*" minlength="3" maxlength="30"
+                    title="Only letters, numbers or dash" />
+                <p class="validator-hint">
+                    Must be 3 to 30 characters
+                    <br />containing only letters, numbers or dash
+                </p>
+            </div>
+            <div class="flex flex-wrap gap-4 p-4">
+                <p class="text-white">Telephone number</p>
+                <input type="tel" class="input validator tabular-nums" required placeholder="-Phone-" pattern="[0-9]*"
+                    minlength="10" maxlength="10" title="Must be 10 digits" />
+                <p class="validator-hint">Must be 10 digits</p>
+            </div>
+            <div class="flex flex-wrap gap-4 p-4">
+                <p class="text-white">Email</p>
+                <input class="input validator" type="email" required placeholder="-Email address-" />
+                <div class="validator-hint">Enter valid email address</div>
+            </div>
+            <div class="flex flex-wrap gap-4 p-4">
+                <p class="text-white">Date</p><br>
+                <input type="date" class="input" />
+            </div>
+            <div class="flex flex-wrap gap-4 p-4">
+                <p class="text-white">Time</p>
+                <input type="time" class="input" />
+            </div>
+            <div class="flex flex-wrap gap-4 p-4">
+                <p class="text-white">Seating</p>
+                <select class="select">
+                    <option disabled selected>Preferred seating</option>
+                    <option>Indoor(Restaurant)</option>
+                    <option>Indoor(Bar)</option>
+                    <option>Terrace</option>
+                    <option>Rooftop</option>
+                </select>
+            </div>
+            <div class="flex flex-wrap gap-4 p-4">
+                <p class="text-white">Party Size</p>
+                <input type="number" class="input validator" required placeholder="How many guests in your party?"
+                    min="1" max="10" title="Must be between be 1 to 10" />
+                <p class="validator-hint">Must be between be 1 to 10</p>
+            </div>
+            <div class="flex flex-wrap gap-4 p-4">
+                <fieldset class="fieldset">
+                    <legend class="fieldset-legend text-white">Any Special Requests?</legend>
+                    <textarea class="textarea h-40 w-80" placeholder="Write something..."></textarea>
+                    <div class="label text-white">(Optional)</div>
+                </fieldset>
+            </div>
+            <div class="flex flex-wrap gap-4 p-4">
+                <button class="btn btn-outline btn-warning btn w-80 btn text-[#d6ab00] border-[#d6ab00] bg-transparent 
+                 hover:bg-[#d6ab00] hover:text-black">RESERVE</button>
+            </div>
+
+        </form>
+    </div>
+    <footer class="footer sm:footer-horizontal bg-neutral text-neutral-content p-10">
+        <aside>
+            <img src="./Assets/Images/Logo/Logo-removebg-preview.ico">
+            <p>
+                <strong>Nile Terrace</strong>
+                <br />
+                <i>Come for a drink, Stay for a meal</i>
+            </p>
+        </aside>
+        <nav>
+            <h6 class="footer-title text-2xl">Social</h6>
+            <div class="grid grid-flow-col gap-4">
+                <a href="https://www.linkedin.com/in/abel-abaho-b36a752a6?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                    target="_blank"><i class="bx bxl-linkedin"></i></a>
+                <a href="https://x.com/Abel_Abaho?t=aNoqYc_xLgap5BLuvc2Etw&s=09" target="_blank"><i
+                        class="bx bxl-twitter"></i></a>
+                <a href="https://wa.me/256784803650" target="_blank"><i class="bx bxl-whatsapp"></i></a>
+                <a href="https://www.instagram.com/_that.abaho.guy?igsh=eTIyMDl4bnkwOHpmr" target="_blank"><i
+                        class="bx bxl-instagram"></i></a>
+            </div>
+            <p class="text-2xl">
+                <i>©Nile Terrace 2025</i>
+            </p>
+        </nav>
+    </footer>
+</body>
+
+</html>
